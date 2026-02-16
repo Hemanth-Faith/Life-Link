@@ -1,0 +1,2 @@
+/* minimal import of original global styles - the full styles remain in the component file */
+html,body,#root{height:100%;}
